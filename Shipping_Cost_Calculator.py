@@ -1,5 +1,4 @@
 # Here is a new update by abomaher.dev
-# Here is another update by abomaher.dev
 
 # Shipping Cost Calculator
 
